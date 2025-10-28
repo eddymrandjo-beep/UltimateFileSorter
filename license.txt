@@ -1,0 +1,25 @@
+Ultimate File Sorter – Licence d'utilisation
+--------------------------------------------
+
+Merci d'utiliser Ultimate File Sorter, développé par Eddy.
+
+Ce logiciel est fourni "tel quel", sans garantie explicite ou implicite. Vous êtes autorisé à l'utiliser, le copier et le distribuer à des fins personnelles ou professionnelles, à condition de ne pas modifier le code source sans autorisation.
+
+En installant ce programme, vous acceptez les conditions suivantes :
+- L'auteur ne pourra être tenu responsable de toute perte de données ou dysfonctionnement lié à l'utilisation du logiciel.
+- Toute redistribution doit inclure ce fichier de licence.
+- Pour toute question ou assistance, contactez : https://t.me/midoriathe
+
+---
+
+Ultimate File Sorter – Usage License
+------------------------------------
+
+Thank you for using Ultimate File Sorter, developed by Eddy.
+
+This software is provided "as is", without any express or implied warranty. You are allowed to use, copy, and distribute it for personal or professional purposes, provided you do not modify the source code without permission.
+
+By installing this program, you agree to the following terms:
+- The author is not responsible for any data loss or malfunction caused by the use of this software.
+- Any redistribution must include this license file.
+- For questions or support, contact: https://t.me/midoriathe
